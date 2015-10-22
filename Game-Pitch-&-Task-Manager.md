@@ -4,4 +4,4 @@
 Game Pitch for our One Dimension Mario game
 
 
-[****Here is our task manager (example now)****] (http://scrumy.com/OneDimensionMario)
+[****___Here is our task manager (example now)___****] (http://scrumy.com/OneDimensionMario)
