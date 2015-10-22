@@ -1,4 +1,5 @@
-Welcome to the One-Dimension-Mario wiki!
+
+
 
 Game Pitch for our One Dimension Mario game
 
